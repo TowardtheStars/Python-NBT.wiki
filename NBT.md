@@ -97,7 +97,7 @@ Same as NBTTagBase.
 | NBTTagDouble | Class for TAG_Double | `float` |
 | NBTTagString | Class for TAG_String | String with 65535 bytes of data or less |
 
-### Array-like NBT Classes
+### Array-like NBT
 
 Contains NBTTagByteArray, NBTTagIntArray, and NBTTagLongArray. Added validator for entries.
 Trying to input invalid entries will raise a `ValueError`.
