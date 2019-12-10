@@ -13,6 +13,12 @@ Also named and can be referred as "TAG_Base", which is the name on [Minecraft Wi
 
 #### Initializer
 
+`NBTTagBase(value=None, **kwargs)`
+
+| Parameter | Default Value | Description |
+|--|--|
+|
+
 **NO, PLEASE DON'T USE THIS**
 
 #### Properties
@@ -80,7 +86,7 @@ Use subclasses instead.
 | NBTTagByte | Class for TAG_Byte | integer in `range(-128, 128)` |
 | NBTTagShort | Class for TAG_Short | integer in `range(-65536, 65536)` |
 | NBTTagInt | Class for TAG_Int | integer in `range(-2,147,483,648‬, 2,147,483,648‬)` |
-| NBTTagLong | Class for TAG_Long | interger in `range(-9,223,372,036,854,775,808‬, 9,223,372,036,854,775,808‬) |
+| NBTTagLong | Class for TAG_Long | interger in `range(-9,223,372,036,854,775,808‬, 9,223,372,036,854,775,808‬)` |
 | NBTTagFloat | Class for TAG_Float | `float` | 
 | NBTTagDouble | Class for TAG_Double | `float` |
 | NBTTagString | Class for TAG_String | string with 65535 bytes or less |
@@ -106,6 +112,10 @@ This class is also a subclass of `list`, so feel free to use its subclasses like
 |-------|-------------|---------------|
 | NBTTagByteArray | Class for TAG_Byte_Array | integer in `range(-128, 128)` |
 | NBTTagIntArray | Class for TAG_Int_Array | integer in `range(-2,147,483,648‬, 2,147,483,648‬)` |
-| NBTTagLongArray | Class for TAG_Long_Array | interger in `range(-9,223,372,036,854,775,808‬, 9,223,372,036,854,775,808‬) |
-| NBTTagList | Class for TAG_List | instances of NBTTagBase |
+| NBTTagLongArray | Class for TAG_Long_Array | interger in `range(-9,223,372,036,854,775,808‬, 9,223,372,036,854,775,808‬)` |
+| [NBTTagList](#nbttaglist) | Class for TAG_List | instances of NBTTagBase |
+
+### NBTTagList(NBTTagContainerList)
+
+
 
