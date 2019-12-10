@@ -197,3 +197,42 @@ Write an NBT `tag` to binary file.
 
 Return an NBT object according to `json_obj`.
 And its argument must be as same format as what `NBTTagBase.json_obj(full_json=True)` exports.
+
+## Constants
+
+```python
+TAG_END         =  0
+TAG_BYTE        =  1
+TAG_SHORT       =  2
+TAG_INT         =  3
+TAG_LONG        =  4
+TAG_FLOAT       =  5
+TAG_DOUBLE      =  6
+TAG_BYTE_ARRAY  =  7
+TAG_STRING      =  8
+TAG_LIST        =  9
+TAG_COMPOUND    = 10
+TAG_INT_ARRAY   = 11
+TAG_LONG_ARRAY  = 12
+```
+
+`TAGLIST`: A dict maps ids of different types NBT to their classes.
+
+For compatibility with names on Minecraft Wiki, just in case.
+
+```python
+TAG            = NBTTagBase
+TAG_Byte       = NBTTagByte
+TAG_Short      = NBTTagShort
+TAG_Int        = NBTTagInt
+TAG_Long       = NBTTagLong
+TAG_Float      = NBTTagFloat
+TAG_Double     = NBTTagDouble
+TAG_Byte_Array = NBTTagByteArray
+TAG_Int_Array  = NBTTagIntArray
+TAG_Long_Array = NBTTagLongArray
+TAG_String     = NBTTagString
+TAG_List       = NBTTagList
+TAG_Compound   = NBTTagCompound
+TAG_End        = NBTTagEnd
+```
