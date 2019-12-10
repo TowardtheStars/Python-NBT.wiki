@@ -1,2 +1,2 @@
-- Home
+- [Home](https://github.com/TowardtheStars/Python-NBT/wiki)
 - NBT
