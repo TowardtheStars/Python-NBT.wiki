@@ -67,7 +67,7 @@ Returns `repr(tag.json_obj())`
 
 ### Single Value NBT
 
-Contains NBTTagByte, NBTTagShort, NBTTagInt, NBTTagLong, NBTTagFloat, NBTTagDouble, and NBTTagString.
+Contains `NBTTagByte`, `NBTTagShort`, `NBTTagInt`, `NBTTagLong`, `NBTTagFloat`, `NBTTagDouble`, and `NBTTagString`.
 Added validator for values.
 Trying to input invalid values will raise a `ValueError`.
 
@@ -99,7 +99,7 @@ Same as NBTTagBase.
 
 ### Array-like NBT
 
-Contains NBTTagByteArray, NBTTagIntArray, and NBTTagLongArray. Added validator for entries.
+Contains `NBTTagByteArray`, `NBTTagIntArray`, and `NBTTagLongArray`. Added validator for entries.
 Trying to input invalid entries will raise a `ValueError`.
 
 These classes are also subclasses of `list`, so you can add, edit, delete, get items like doing so in a list.
@@ -179,13 +179,13 @@ Same as NBTTagBase.
 
 ## Functions
 
-### read_from_nbt_file(file)
+### `read_from_nbt_file(file)`
 
 Read from NBT file. Returns an NBTTagBase.
 
 `file` can be path to file, or an file pointer with mode `'rb'`.
 
-### write_to_nbt_file(file, tag, name='')
+### `write_to_nbt_file(file, tag, name='')`
 
 Write an NBT `tag` to binary file.
 
@@ -193,7 +193,7 @@ Write an NBT `tag` to binary file.
 `tag` must be an `NBTTagCompound`.
 `name` can be whatever string you want, this will be the name of root tag of this file. However, this is not used in Minecraft or mods of the game, so leave it default.
 
-### from_json(json_obj)
+### `from_json(json_obj)`
 
 Return an NBT object according to `json_obj`.
 And its argument must be as same format as what `NBTTagBase.json_obj(full_json=True)` exports.
